@@ -1,0 +1,51 @@
+<html>
+<head>
+  <style>
+    /* General Styling */
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #333; line-height: 1.6;}
+    .container { max-width: 900px; background-color: white; text-align: left; margin: 0 auto; padding: 20px;}
+    /* Header Styling */
+    .header-table { border-bottom: 2px solid #e0e0e0; margin-bottom: 15px; }
+    .header-text { font-size: 20px; color: #dc3545; margin: 0; padding-bottom: 5px; } /* Red for attendance issue/urgency */
+    /* Body Content */
+    .important-note { background-color: #f8d7da; border-left: 5px solid #dc3545; padding: 10px; margin: 15px 0; font-style: italic; color: #721c24; }
+    /* Footer Styling */
+    .footer { margin-top: 20px; font-size: 12px; color: #888; text-align: center; border-top: 1px solid #e9ecef; padding-top: 10px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <table width="100%" border="0" cellspacing="0" cellpadding="0" class="header-table">
+      <tr>
+        <td align="left" style="padding:0; margin:0;">
+          <h1 class="header-text">Daily Attendance Regularization Reminder</h1>
+        </td>
+        <td align="right" style="padding:0; margin:0;">
+          <img src="https://storage.googleapis.com/tsm-hrms/logo/tsm-logo.png" width="70" height="50" alt="Company Logo" style="display:block;" />
+        </td>
+      </tr>
+    </table>
+
+    <p>Dear <b>{{firstName}} {{lastName}}</b>,</p> 
+    
+    <p>Your attendance for <b>yesterday ({{date}})</b> is incomplete. which includes being marked absent or having missing clock-in/out records.</p>
+
+    <p>Please submit an Attendance Regularization (AR) request now to correct your records and prevent any issues.</p>
+    
+    <p>
+      Please <a href="https://hrms.stackmentalist.com/attendance-regularization" target="_blank" style="color:#dc3545; text-decoration:underline; font-weight:bold;">click here</a> to submit your Attendance Regularization request.
+    </p>
+
+    <p>
+      If you have already submitted your Attendance Regularization request for this day, please ignore this email.
+    </p>
+
+    <p>Warm Regards, <br/>
+    Team TSM</p>
+
+    <div class="footer">
+      This is an automated notification. Please do not reply to this email.
+    </div>
+  </div>
+</body>
+</html>

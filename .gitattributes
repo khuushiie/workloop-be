@@ -1,0 +1,19 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Ensure TypeScript/JavaScript files always have LF line endings
+*.ts text eol=lf
+*.tsx text eol=lf
+*.js text eol=lf
+*.jsx text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+
+# Ensure shell scripts always have LF line endings
+*.sh text eol=lf
+.husky/* text eol=lf
+
+# Ensure Windows batch files have CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+

@@ -1,0 +1,108 @@
+[
+  {
+    "key": "showKpis",
+    "name": "Show KPIs",
+    "enabled": true,
+    "description": "Controls visibility of KPI components in the dashboard and navigation",
+    "category": "ui_visibility"
+  },
+  {
+    "key": "showTimesheet",
+    "name": "Show Timesheet",
+    "enabled": false,
+    "description": "Controls visibility of Timesheet components in the dashboard and navigation",
+    "category": "ui_visibility"
+  },
+  {
+    "key": "leave_workflow",
+    "name": "Leave Workflow",
+    "enabled": true,
+    "description": "Enables multi-level approval workflow for leave requests (L1 → L2 → Admin)",
+    "category": "workflow"
+  },
+  {
+    "key": "ar_workflow",
+    "name": "AR Workflow",
+    "enabled": false,
+    "description": "Enables multi-level approval workflow for attendance regularization (L1 → L2 → Admin)",
+    "category": "workflow"
+  },
+  {
+    "key": "timesheet_workflow",
+    "name": "Timesheet Workflow",
+    "enabled": false,
+    "description": "Enables multi-level approval workflow for timesheets (L1 → L2 → Admin)",
+    "category": "workflow"
+  },
+  {
+    "key": "showTeamTimesheetApproval",
+    "name": "Show Team Timesheet Approval",
+    "enabled": false,
+    "description": "Controls visibility of Team Timesheet Approvals menu item for managers and employees",
+    "category": "ui_visibility"
+  },
+  {
+    "key": "showArApproval",
+    "name": "Show AR Approval",
+    "enabled": false,
+    "description": "Controls visibility of Attendance Regularization Approval menu item",
+    "category": "ui_visibility"
+  },
+  {
+    "key": "showTeamLeaveApproval",
+    "name": "Show Team Leave Approval",
+    "enabled": false,
+    "description": "Controls visibility of Team Leave Approval menu item for managers",
+    "category": "ui_visibility"
+  },
+  {
+    "key": "showTeamArApproval",
+    "name": "Show Team AR Approval",
+    "enabled": false,
+    "description": "Controls visibility of Team AR Approval menu item for managers",
+    "category": "ui_visibility"
+  },
+  {
+    "key": "showkpiapproval",
+    "name": "Show KPI Approval",
+    "enabled": false,
+    "description": "Enables multi-level approval workflow for KPI scoring (Reporting Manager → Functional Manager → Admin)",
+    "category": "ui_visibility"
+  },
+  {
+    "key": "showGameBooking",
+    "name": "Show Game Booking",
+    "enabled": false,
+    "description": "Controls visibility of Game Booking tab in Employee Service Portal",
+    "category": "ui_visibility"
+  },
+  {
+    "key": "game_booking_workflow",
+    "name": "Game Booking Workflow",
+    "enabled": false,
+    "description": "Enables multi-level approval workflow for game bookings (L1 → L2). When OFF, bookings are auto-approved.",
+    "category": "workflow"
+  },
+  {
+    "key": "use_v2_attendance",
+    "name": "Use V2 Attendance",
+    "enabled": false,
+    "description": "Enables the V2 attendance module",
+    "category": "module_version"
+  },
+  {
+    "key": "use_v2_leave",
+    "name": "Use V2 Leave",
+    "enabled": true,
+    "description": "Enables the V2 leave module",
+    "category": "module_version"
+  },
+  {
+    "key": "use_v2_workflow",
+    "name": "Use V2 Workflow",
+    "enabled": true,
+    "description": "Enables the V2 workflow module",
+    "category": "module_version"
+  }
+]
+

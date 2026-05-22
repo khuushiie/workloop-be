@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      color: #333;
+      line-height: 1.6;
+    }
+    .container {
+      padding: 20px;
+    }
+    .header {
+      color: #0056b3;
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+    .info-table {
+      border-collapse: collapse;
+      margin: 16px 0;
+      width: 100%;
+      max-width: 600px;
+    }
+    .info-table td {
+      padding: 8px 12px;
+      border-bottom: 1px solid #eee;
+    }
+    .label {
+      font-weight: bold;
+      width: 200px;
+    }
+    .footer {
+      margin-top: 30px;
+      font-size: 12px;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2 class="header">Organization User Limit Request</h2>
+    <p>The following organization has requested additional user seats:</p>
+    
+    <table class="info-table">
+      <tr>
+        <td class="label">Organization:</td>
+        <td>{{orgName}}</td>
+      </tr>
+      <tr>
+        <td class="label">Organization Email:</td>
+        <td>{{orgEmail}}</td>
+      </tr>
+      <tr>
+        <td class="label">Additional Users Requested:</td>
+        <td>{{requestedCount}}</td>
+      </tr>
+      <tr>
+        <td class="label">Requested By:</td>
+        <td>{{requesterName}} ({{requesterEmail}})</td>
+      </tr>
+      <tr>
+        <td class="label">Requested At:</td>
+        <td>{{requestedAt}}</td>
+      </tr>
+    </table>
+    
+    <p>Please review and update the organization's user limit as appropriate.</p>
+    
+    <div class="footer">
+      <p>This is an automated message from the HRMS platform.</p>
+    </div>
+  </div>
+</body>
+</html>

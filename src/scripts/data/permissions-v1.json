@@ -1,0 +1,802 @@
+[
+  {
+    "_id": { "$oid": "6929ab8006cd4e9319cbdc4d" },
+    "code": "EMPLOYEE_MANAGEMENT",
+    "name": "Employee Management",
+    "type": "MODULE",
+    "parentId": { "$oid": "69406279841b522ce00441dc" },
+    "order": 30
+  },
+  {
+    "_id": { "$oid": "6929ab8006cd4e9319cbdc57" },
+    "code": "EMPLOYEE_MANAGEMENT_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab8006cd4e9319cbdc4d" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929ab8106cd4e9319cbdc5b" },
+    "code": "EMPLOYEE_MANAGEMENT_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab8006cd4e9319cbdc4d" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929ab8606cd4e9319cbdc7f" },
+    "code": "TIMESHEET_MANAGEMENT",
+    "name": "Timesheet Management",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "6940621a8821731313f6d357" },
+    "order": 40
+  },
+  {
+    "_id": { "$oid": "6929ab8706cd4e9319cbdc82" },
+    "code": "TIMESHEET_MANAGEMENT_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab8606cd4e9319cbdc7f" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929ab8706cd4e9319cbdc85" },
+    "code": "TIMESHEET_MANAGEMENT_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab8606cd4e9319cbdc7f" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929ab8906cd4e9319cbdc91" },
+    "code": "HOLIDAY_MANAGEMENT",
+    "name": "Holiday Management",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "6929ab9906cd4e9319cbdcfa" },
+    "order": 40
+  },
+  {
+    "_id": { "$oid": "6929ab8906cd4e9319cbdc94" },
+    "code": "HOLIDAY_MANAGEMENT_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab8906cd4e9319cbdc91" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929ab8a06cd4e9319cbdc97" },
+    "code": "HOLIDAY_MANAGEMENT_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab8906cd4e9319cbdc91" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929ab8c06cd4e9319cbdca6" },
+    "code": "SURVEY_MANAGEMENT",
+    "name": "Survey Creation",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "6940623d8821731313f6d3e4" },
+    "order": 20
+  },
+  {
+    "_id": { "$oid": "6929ab8e06cd4e9319cbdcaf" },
+    "code": "SURVEY_RESPONSES",
+    "name": "Survey Responses",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "6940623d8821731313f6d3e4" },
+    "order": 30
+  },
+  {
+    "_id": { "$oid": "6929ab8e06cd4e9319cbdcb2" },
+    "code": "SURVEY_RESPONSE_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab8e06cd4e9319cbdcaf" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929ab8e06cd4e9319cbdcb5" },
+    "code": "SURVEY_RESPONSE_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab8e06cd4e9319cbdcaf" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929ab9106cd4e9319cbdcc4" },
+    "code": "KPI_MANAGEMENT",
+    "name": "KPI Assignment",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "6929ab9906cd4e9319cbdcfa" },
+    "order": 60
+  },
+  {
+    "_id": { "$oid": "6929ab9106cd4e9319cbdcc7" },
+    "code": "KPI_ASSIGNMENTS_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab9106cd4e9319cbdcc4" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929ab9206cd4e9319cbdcca" },
+    "code": "KPI_ASSIGNMENTS_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab9106cd4e9319cbdcc4" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929ab9206cd4e9319cbdccd" },
+    "code": "ADMIN_KPI_SCORING",
+    "name": "KPI Scoring",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "694062298821731313f6d392" },
+    "order": 20
+  },
+  {
+    "_id": { "$oid": "6929ab9306cd4e9319cbdcd0" },
+    "code": "KPI_SCORES_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab9206cd4e9319cbdccd" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929ab9306cd4e9319cbdcd3" },
+    "code": "KPI_SCORES_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab9206cd4e9319cbdccd" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929ab9406cd4e9319cbdcd9" },
+    "code": "REGULARIZATION_MANAGEMENT",
+    "name": "Regularization Management",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "694061f68821731313f6d2c0" },
+    "order": 25
+  },
+  {
+    "_id": { "$oid": "6929ab9406cd4e9319cbdcdc" },
+    "code": "REGULARIZATION_MANAGEMENT_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab9406cd4e9319cbdcd9" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929ab9506cd4e9319cbdcdf" },
+    "code": "REGULARIZATION_MANAGEMENT_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab9406cd4e9319cbdcd9" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929ab9506cd4e9319cbdce2" },
+    "code": "REPORTS",
+    "name": "Reports",
+    "type": "MODULE",
+    "parentId": { "$oid": "69406279841b522ce00441dc" },
+    "order": 80
+  },
+  {
+    "_id": { "$oid": "6929ab9606cd4e9319cbdce5" },
+    "code": "REPORTS_ATTENDANCE",
+    "name": "Attendance Report",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "6929ab9506cd4e9319cbdce2" },
+    "order": 10
+  },
+  {
+    "_id": { "$oid": "6929ab9606cd4e9319cbdce8" },
+    "code": "REPORTS_ATTENDANCE_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab9606cd4e9319cbdce5" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929ab9706cd4e9319cbdceb" },
+    "code": "REPORTS_ATTENDANCE_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab9606cd4e9319cbdce5" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929ab9706cd4e9319cbdcee" },
+    "code": "REPORTS_REGULARIZATION",
+    "name": "Regularization Report",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "6929ab9506cd4e9319cbdce2" },
+    "order": 20
+  },
+  {
+    "_id": { "$oid": "6929ab9806cd4e9319cbdcf1" },
+    "code": "REPORTS_REGULARIZATION_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab9706cd4e9319cbdcee" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929ab9806cd4e9319cbdcf4" },
+    "code": "REPORTS_LEAVE_BALANCE",
+    "name": "Leave Balance Report",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "6929ab9506cd4e9319cbdce2" },
+    "order": 30
+  },
+  {
+    "_id": { "$oid": "6929ab9906cd4e9319cbdcf7" },
+    "code": "REPORTS_LEAVE_BALANCE_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab9806cd4e9319cbdcf4" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929ab9906cd4e9319cbdcfa" },
+    "code": "ADMIN_CONFIG",
+    "name": "Admin Config",
+    "type": "MODULE",
+    "parentId": { "$oid": "69406279841b522ce00441dc" },
+    "order": 20
+  },
+  {
+    "_id": { "$oid": "6929ab9a06cd4e9319cbdcfd" },
+    "code": "ACCESS_RIGHT",
+    "name": "Access Right Management",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "6929ab9906cd4e9319cbdcfa" },
+    "order": 20
+  },
+  {
+    "_id": { "$oid": "6929ab9a06cd4e9319cbdd00" },
+    "code": "ACCESS_RIGHT_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab9a06cd4e9319cbdcfd" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929ab9a06cd4e9319cbdd03" },
+    "code": "ACCESS_RIGHT_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab9a06cd4e9319cbdcfd" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929ab9b06cd4e9319cbdd06" },
+    "code": "FEATURE_FLAGS",
+    "name": "Control Center",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "6929ab9906cd4e9319cbdcfa" },
+    "order": 30
+  },
+  {
+    "_id": { "$oid": "6929ab9b06cd4e9319cbdd09" },
+    "code": "FEATURE_FLAGS_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab9b06cd4e9319cbdd06" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929ab9c06cd4e9319cbdd0c" },
+    "code": "FEATURE_FLAGS_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab9b06cd4e9319cbdd06" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929ab9c06cd4e9319cbdd0f" },
+    "code": "MASTER_CONFIG",
+    "name": "Master Config",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "6929ab9906cd4e9319cbdcfa" },
+    "order": 50
+  },
+  {
+    "_id": { "$oid": "6929ab9d06cd4e9319cbdd12" },
+    "code": "MASTER_CONFIG_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab9c06cd4e9319cbdd0f" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929ab9d06cd4e9319cbdd15" },
+    "code": "MASTER_CONFIG_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab9c06cd4e9319cbdd0f" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929aba006cd4e9319cbdd2a" },
+    "code": "MY_PERFORMANCE",
+    "name": "My Performance",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "694062298821731313f6d392" },
+    "order": 10
+  },
+  {
+    "_id": { "$oid": "6929aba106cd4e9319cbdd2d" },
+    "code": "MY_PERFORMANCE_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929aba006cd4e9319cbdd2a" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929aba106cd4e9319cbdd30" },
+    "code": "EMPLOYEE_PROFILE",
+    "name": "My Profile",
+    "type": "MODULE",
+    "parentId": { "$oid": "69406279841b522ce00441dc" },
+    "order": 40
+  },
+  {
+    "_id": { "$oid": "6929aba206cd4e9319cbdd33" },
+    "code": "EMPLOYEE_PROFILE_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929aba106cd4e9319cbdd30" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929aba206cd4e9319cbdd36" },
+    "code": "APPLY_LEAVE",
+    "name": "Apply Leave",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "694061f68821731313f6d2c0" },
+    "order": 10
+  },
+  {
+    "_id": { "$oid": "6929aba306cd4e9319cbdd39" },
+    "code": "APPLY_LEAVE_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929aba206cd4e9319cbdd36" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929aba606cd4e9319cbdd4b" },
+    "code": "MY_TIMESHEETS",
+    "name": "My Timesheet",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "6940621a8821731313f6d357" },
+    "order": 10
+  },
+  {
+    "_id": { "$oid": "6929aba606cd4e9319cbdd4e" },
+    "code": "MY_TIMESHEETS_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929aba606cd4e9319cbdd4b" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6929aba706cd4e9319cbdd51" },
+    "code": "MY_SURVEYS",
+    "name": "My Surveys",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "6940623d8821731313f6d3e4" },
+    "order": 10
+  },
+  {
+    "_id": { "$oid": "6929aba706cd4e9319cbdd54" },
+    "code": "MY_ SURVEYS_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929aba706cd4e9319cbdd51" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "694061d68821731313f6d243" },
+    "code": "LEAVE_BALANCES",
+    "name": "Leave Balance",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "6929ab9906cd4e9319cbdcfa" },
+    "order": 10
+  },
+  {
+    "_id": { "$oid": "694061d88821731313f6d24b" },
+    "code": "LEAVE_BALANCES_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "694061d68821731313f6d243" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "694061da8821731313f6d253" },
+    "code": "LEAVE_BALANCES_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "694061d68821731313f6d243" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "694061f48821731313f6d2b9" },
+    "code": "EMPLOYEE_PROFILE_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929aba106cd4e9319cbdd30" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "694061f68821731313f6d2c0" },
+    "code": "LEAVE_ATTENDANCE",
+    "name": "Leave & Attendance",
+    "type": "MODULE",
+    "parentId": { "$oid": "69406279841b522ce00441dc" },
+    "order": 50
+  },
+  {
+    "_id": { "$oid": "694061fa8821731313f6d2d1" },
+    "code": "APPLY_LEAVE_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929aba206cd4e9319cbdd36" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "694061fc8821731313f6d2d9" },
+    "code": "APPLY_AR",
+    "name": "Apply AR",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "694061f68821731313f6d2c0" },
+    "order": 20
+  },
+  {
+    "_id": { "$oid": "694061fe8821731313f6d2e1" },
+    "code": "APPLY_AR_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "694061fc8821731313f6d2d9" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "694061ff8821731313f6d2e9" },
+    "code": "APPLY_AR_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "694061fc8821731313f6d2d9" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "694062078821731313f6d307" },
+    "code": "LEAVE_APPROVALS",
+    "name": "Leave Approvals",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "694061f68821731313f6d2c0" },
+    "order": 40
+  },
+  {
+    "_id": { "$oid": "694062098821731313f6d30f" },
+    "code": "LEAVE_REQUESTS_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "694062078821731313f6d307" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6940620b8821731313f6d317" },
+    "code": "LEAVE_REQUESTS_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "694062078821731313f6d307" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "694062158821731313f6d340" },
+    "code": "MY_ATTENDANCE",
+    "name": "My Attendance",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "694061f68821731313f6d2c0" },
+    "order": 60
+  },
+  {
+    "_id": { "$oid": "694062168821731313f6d348" },
+    "code": "MY_ATTENDANCE_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "694062158821731313f6d340" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "694062188821731313f6d350" },
+    "code": "MY_ATTENDANCE_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "694062158821731313f6d340" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6940621a8821731313f6d357" },
+    "code": "TIMESHEET",
+    "name": "Timesheet",
+    "type": "MODULE",
+    "parentId": { "$oid": "69406279841b522ce00441dc" },
+    "order": 60
+  },
+  {
+    "_id": { "$oid": "6940621e8821731313f6d368" },
+    "code": "MY_TIMESHEETS_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929aba606cd4e9319cbdd4b" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "694062298821731313f6d392" },
+    "code": "PERFORMANCE",
+    "name": "Performance",
+    "type": "MODULE",
+    "parentId": { "$oid": "69406279841b522ce00441dc" },
+    "order": 70
+  },
+  {
+    "_id": { "$oid": "6940622d8821731313f6d3a3" },
+    "code": "MY_PERFORMANCE_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929aba006cd4e9319cbdd2a" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "694062388821731313f6d3ce" },
+    "code": "REPORTS_REGULARIZATION_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab9706cd4e9319cbdcee" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6940623c8821731313f6d3dd" },
+    "code": "REPORTS_LEAVE_BALANCE_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929ab9806cd4e9319cbdcf4" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6940623d8821731313f6d3e4" },
+    "code": "SURVEYS",
+    "name": "Surveys",
+    "type": "MODULE",
+    "parentId": { "$oid": "69406279841b522ce00441dc" },
+    "order": 90
+  },
+  {
+    "_id": { "$oid": "694062418821731313f6d3f5" },
+    "code": "MY_SURVEYS_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "6929aba706cd4e9319cbdd51" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "69406279841b522ce00441dc" },
+    "code": "HRMS",
+    "name": "HRMS",
+    "type": "ROOT",
+    "parentId": null,
+    "order": 91
+  },
+  {
+    "_id": { "$oid": "69787eb63c9271a127c3234b" },
+    "code": "RESOURCE_ALLOCATION",
+    "name": "Resource Allocation",
+    "type": "MODULE",
+    "parentId": { "$oid": "69406279841b522ce00441dc" },
+    "order": 91
+  },
+  {
+    "_id": { "$oid": "69787ec03c9271a127c32375" },
+    "code": "PROJECT_MANAGEMENT",
+    "name": "Project Management",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "69787eb63c9271a127c3234b" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "69787ec03c9271a127c3237d" },
+    "code": "PROJECT_MANAGEMENT_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "69787ec03c9271a127c32375" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "69787ec03c9271a127c32385" },
+    "code": "PROJECT_MANAGEMENT_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "69787ec03c9271a127c32375" },
+    "order": 1
+  },
+  {
+    "_id": { "$oid": "69787ecd3c9271a127c3239d" },
+    "code": "RESOURCE_MANAGEMENT",
+    "name": "Resource Management",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "69787eb63c9271a127c3234b" },
+    "order": 1
+  },
+  {
+    "_id": { "$oid": "69787ecd3c9271a127c323a5" },
+    "code": "RESOURCE_MANAGEMENT_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "69787ecd3c9271a127c3239d" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "69787ecd3c9271a127c323ad" },
+    "code": "RESOURCE_MANAGEMENT_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "69787ecd3c9271a127c3239d" },
+    "order": 1
+  },
+  {
+    "_id": { "$oid": "6978c97d3c9271a127c43697" },
+    "code": "EMPLOYEE_SERVICE",
+    "name": "Employee Service",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "6929ab9906cd4e9319cbdcfa" },
+    "order": 61
+  },
+  {
+    "_id": { "$oid": "6978c97d3c9271a127c4369f" },
+    "code": "EMPLOYEE_SERVICE_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "6978c97d3c9271a127c43697" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6978c97d3c9271a127c436a7" },
+    "code": "EMPLOYEE_SERVICE_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "6978c97d3c9271a127c43697" },
+    "order": 1
+  },
+  {
+    "_id": { "$oid": "6978c9863c9271a127c436bf" },
+    "code": "EMPLOYEE_SELF_SERVICE",
+    "name": "Employee Self Service",
+    "type": "MODULE",
+    "parentId": { "$oid": "69406279841b522ce00441dc" },
+    "order": 92
+  },
+  {
+    "_id": { "$oid": "6978c9863c9271a127c436c7" },
+    "code": "EMPLOYEE_SELF_SERVICE_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "6978c9863c9271a127c436bf" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6978c9873c9271a127c436cf" },
+    "code": "EMPLOYEE_SELF_SERVICE_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "6978c9863c9271a127c436bf" },
+    "order": 1
+  },
+  {
+    "_id": { "$oid": "6a50b0013c9271a127d00001" },
+    "code": "GAME_BOOKING",
+    "name": "Game Booking",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "6929ab9906cd4e9319cbdcfa" },
+    "order": 70
+  },
+  {
+    "_id": { "$oid": "6a50b0013c9271a127d00002" },
+    "code": "GAME_BOOKING_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "6a50b0013c9271a127d00001" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6a50b0013c9271a127d00003" },
+    "code": "GAME_BOOKING_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "6a50b0013c9271a127d00001" },
+    "order": 1
+  },
+  {
+    "_id": { "$oid": "69c674a60bffdf8a268b1e9d" },
+    "code": "BILLING_LICENSE",
+    "name": "Billing & License",
+    "type": "MODULE",
+    "parentId": { "$oid": "6929ab9906cd4e9319cbdcfa" },
+    "order": 142
+  },
+  {
+    "_id": { "$oid": "69c674a60bffdf8a268b1ea0" },
+    "code": "BILLING_LICENSE_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "69c674a60bffdf8a268b1e9d" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "69c674a60bffdf8a268b1ea3" },
+    "code": "BILLING_LICENSE_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "69c674a60bffdf8a268b1e9d" },
+    "order": 1
+  },
+  {
+    "_id": { "$oid": "6b11a0013c9271a127e00010" },
+    "code": "EMAIL_MANAGEMENT",
+    "name": "Email Management",
+    "type": "MODULE",
+    "parentId": { "$oid": "69406279841b522ce00441dc" },
+    "order": 145
+  },
+  {
+    "_id": { "$oid": "6b11a0013c9271a127e00001" },
+    "code": "EMAIL_TEMPLATES",
+    "name": "Email Templates",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "6b11a0013c9271a127e00010" },
+    "order": 10
+  },
+  {
+    "_id": { "$oid": "6b11a0013c9271a127e00002" },
+    "code": "EMAIL_TEMPLATES_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "6b11a0013c9271a127e00001" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6b11a0013c9271a127e00003" },
+    "code": "EMAIL_TEMPLATES_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "6b11a0013c9271a127e00001" },
+    "order": 1
+  },
+  {
+    "_id": { "$oid": "6b11a0013c9271a127e00020" },
+    "code": "EMAIL_CONFIG",
+    "name": "Email Config",
+    "type": "SUBMODULE",
+    "parentId": { "$oid": "6b11a0013c9271a127e00010" },
+    "order": 20
+  },
+  {
+    "_id": { "$oid": "6b11a0013c9271a127e00021" },
+    "code": "EMAIL_CONFIG_VIEW",
+    "name": "View",
+    "type": "ACTION",
+    "parentId": { "$oid": "6b11a0013c9271a127e00020" },
+    "order": 0
+  },
+  {
+    "_id": { "$oid": "6b11a0013c9271a127e00022" },
+    "code": "EMAIL_CONFIG_MANAGE",
+    "name": "View & Edit",
+    "type": "ACTION",
+    "parentId": { "$oid": "6b11a0013c9271a127e00020" },
+    "order": 1
+  }
+]

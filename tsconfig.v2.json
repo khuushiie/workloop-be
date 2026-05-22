@@ -1,0 +1,31 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    /* Strict Type Checking for V2 */
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "strictFunctionTypes": true,
+    "strictBindCallApply": true,
+    "strictPropertyInitialization": true,
+    "noImplicitThis": true,
+    "alwaysStrict": true,
+
+    /* Additional Checks */
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUncheckedIndexedAccess": true,
+
+    /* Emit - Don't emit, just check */
+    "noEmit": true
+  },
+  "include": ["src/v2/**/*.ts"],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "src/v2/**/*.spec.ts",
+    "src/v2/**/*.test.ts"
+  ]
+}

@@ -1,0 +1,72 @@
+<html>
+<head>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #333; line-height: 1.6;}
+    .container { max-width: 900px; background-color: white; text-align: left; margin: 0 auto; padding: 20px;}
+    /* Header Styling */
+    .header-table { border-bottom: 2px solid #e0e0e0; margin-bottom: 15px; }
+    .header-text { font-size: 20px; color: #212121; margin: 0; padding-bottom: 5px; } /* Changed color to blue for reminder */
+    /* Body Content */
+    .important-note { background-color: #fff3cd; border-left: 5px solid #ffc107; padding: 10px; margin: 15px 0; font-style: italic; color: #664d03; }
+    .action-link { display: inline-block; padding: 10px 20px; margin: 10px 0; background-color: #28a745; color: white !important; text-decoration: none; border-radius: 5px; font-weight: bold; }
+
+    .requests-table tr:nth-child(even) { background-color: #f9f9f9; }
+    /* Footer Styling */
+    .footer { margin-top: 20px; font-size: 12px; color: #888; text-align: center; border-top: 1px solid #e9ecef; padding-top: 10px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <table width="100%" border="0" cellspacing="0" cellpadding="0" class="header-table">
+      <tr>
+        <td align="left" style="padding:0; margin:0;">
+          <h1 class="header-text">Monthly Attendance Regularization Reminder</h1>
+        </td>
+        <td align="right" style="padding:0; margin:0;">
+          <img src="https://storage.googleapis.com/tsm-hrms/logo/tsm-logo.png" width="70" height="50" alt="Company Logo" style="display:block;" />
+        </td>
+      </tr>
+    </table>
+
+    <p>Dear <b>{{firstName}} {{lastName}}</b>,</p> <p>This is a monthly reminder regarding any pending Attendance Regularization (AR) request from your reportees. Please make sure that all pending requests are approved or rejected in a timely manner.</p>
+    
+    <h3>Pending Regularization Requests</h3>
+
+    <table class="requests-table" style="width: 100%; border-collapse: collapse; margin: 20px 0; padding: 5px;">
+      <thead>
+        <tr>
+          <th style="background-color: #f2f2f2; color: #555; font-weight: bold;">Employee Name</th>
+          <th style="background-color: #f2f2f2; color: #555; font-weight: bold;">Date</th>
+          <th style="background-color: #f2f2f2; color: #555; font-weight: bold;">Type</th>
+          <th style="background-color: #f2f2f2; color: #555; font-weight: bold;">Check-In</th>
+          <th style="background-color: #f2f2f2; color: #555; font-weight: bold;">Check-Out</th>
+        </tr>
+      </thead>
+      <tbody>
+        {{#each arRequestDetails}}
+        <tr>
+          <td style="border: 1px solid #ddd; padding: 8px; text-align: left; font-size: 14px;">{{fullName}}</td>
+          <td style="border: 1px solid #ddd; padding: 8px; text-align: left; font-size: 14px;">{{date}}</td>
+          <td style="border: 1px solid #ddd; padding: 8px; text-align: left; font-size: 14px;">{{regularizationType}}</td>
+          <td style="border: 1px solid #ddd; padding: 8px; text-align: left; font-size: 14px;">{{requestedCheckInTime}}</td>
+          <td style="border: 1px solid #ddd; padding: 8px; text-align: left; font-size: 14px;">{{requestedCheckOutTime}}</td>
+        </tr>
+        {{/each}}
+      </tbody>
+    </table>
+
+    <p>
+      Please <a href="http://hrms.stackmentalist.com/team/ar-approvals" target="_blank" style="color:#EC2D01; text-decoration:underline; font-weight:bold;">click here</a> to review your pending approvals.
+    </p>
+    
+    <p>Thank you for your cooperation.</p>
+
+    <p>Warm Regards, <br/>
+    Team TSM</p>
+
+    <div class="footer">
+      This is an automated notification. Please do not reply to this email.
+    </div>
+  </div>
+</body>
+</html>

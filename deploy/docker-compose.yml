@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  hrms-backend:
+    image: ${DOCKER_USERNAME}/hrms-backend:latest
+    container_name: hrms-backend
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    env_file:
+      - ../.env
+    environment:
+      - GOOGLE_APPLICATION_CREDENTIALS=/app/hrms-477314-76abd42a40de.json
+    volumes:
+      - ../hrms-477314-76abd42a40de.json:/app/hrms-477314-76abd42a40de.json:ro
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+networks:
+  default:
+    name: hrms-network

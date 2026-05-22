@@ -1,0 +1,794 @@
+[
+    {
+      "categoryName": "Department",
+      "displayName": "Engineering",
+      "filterCode": "engineering",
+      "categoryCode": "department"
+    },
+    {
+      "categoryName": "Department",
+      "displayName": "HR",
+      "filterCode": "hr",
+      "categoryCode": "department"
+    },
+    {
+      "categoryName": "Department",
+      "displayName": "Finance",
+      "filterCode": "finance",
+      "categoryCode": "department"
+    },
+    {
+      "categoryName": "Department",
+      "displayName": "Marketing",
+      "filterCode": "marketing",
+      "categoryCode": "department"
+    },
+    {
+      "categoryName": "Department",
+      "displayName": "Sales",
+      "filterCode": "sales",
+      "categoryCode": "department"
+    },
+    {
+      "categoryName": "Department",
+      "displayName": "Operations",
+      "filterCode": "operations",
+      "categoryCode": "department"
+    },
+    {
+      "categoryName": "Leave Type",
+      "displayName": "Earned Leave",
+      "filterCode": "earned",
+      "categoryCode": "leave_type"
+    },
+    {
+      "categoryName": "Leave Type",
+      "displayName": "Sick Leave",
+      "filterCode": "sick",
+      "categoryCode": "leave_type"
+    },
+    {
+      "categoryName": "Leave Type",
+      "displayName": "Compensatory Leave",
+      "filterCode": "compensatory_leave",
+      "categoryCode": "leave_type"
+    },
+    {
+      "categoryName": "Leave Type",
+      "displayName": "Leave Without Pay",
+      "filterCode": "lwp",
+      "categoryCode": "leave_type"
+    },
+    {
+      "categoryName": "Leave Type",
+      "displayName": "Work From Home",
+      "filterCode": "wfh",
+      "categoryCode": "leave_type"
+    },
+    {
+      "categoryName": "Leave Type",
+      "displayName": "Flexi Weekend",
+      "filterCode": "flexi_weekend",
+      "categoryCode": "leave_type"
+    },
+    {
+      "categoryName": "Leave Type",
+      "displayName": "Optional Holiday",
+      "filterCode": "optional_holiday",
+      "categoryCode": "leave_type"
+    },
+    {
+      "categoryName": "Leave Type",
+      "displayName": "Maternity Leave",
+      "filterCode": "maternity",
+      "categoryCode": "leave_type"
+    },
+    {
+      "categoryName": "Leave Type",
+      "displayName": "Paternity Leave",
+      "filterCode": "paternity",
+      "categoryCode": "leave_type"
+    },
+    {
+      "categoryName": "Leave Status",
+      "displayName": "Pending",
+      "filterCode": "pending",
+      "categoryCode": "leave_status"
+    },
+    {
+      "categoryName": "Leave Status",
+      "displayName": "Approved",
+      "filterCode": "approved",
+      "categoryCode": "leave_status"
+    },
+    {
+      "categoryName": "Leave Status",
+      "displayName": "Rejected",
+      "filterCode": "rejected",
+      "categoryCode": "leave_status"
+    },
+    {
+      "categoryName": "Holiday Type",
+      "displayName": "Mandatory",
+      "filterCode": "mandatory",
+      "categoryCode": "holiday_type"
+    },
+    {
+      "categoryName": "Holiday Type",
+      "displayName": "Optional",
+      "filterCode": "optional",
+      "categoryCode": "holiday_type"
+    },
+    {
+      "categoryName": "Attendance Status",
+      "displayName": "Present",
+      "filterCode": "present",
+      "categoryCode": "attendance_status"
+    },
+    {
+      "categoryName": "Attendance Status",
+      "displayName": "Absent",
+      "filterCode": "absent",
+      "categoryCode": "attendance_status"
+    },
+    {
+      "categoryName": "Attendance Status",
+      "displayName": "Half Day",
+      "filterCode": "half_day",
+      "categoryCode": "attendance_status"
+    },
+    {
+      "categoryName": "Attendance Status",
+      "displayName": "Work From Home",
+      "filterCode": "work_from_home",
+      "categoryCode": "attendance_status"
+    },
+    {
+      "categoryName": "Employment Status",
+      "displayName": "Active",
+      "filterCode": "active",
+      "categoryCode": "employment_status"
+    },
+    {
+      "categoryName": "Employment Status",
+      "displayName": "Inactive",
+      "filterCode": "inactive",
+      "categoryCode": "employment_status"
+    },
+    {
+      "categoryName": "Employment Status",
+      "displayName": "Terminated",
+      "filterCode": "terminated",
+      "categoryCode": "employment_status"
+    },
+    {
+      "categoryName": "Gender",
+      "displayName": "Male",
+      "filterCode": "male",
+      "categoryCode": "gender"
+    },
+    {
+      "categoryName": "Gender",
+      "displayName": "Female",
+      "filterCode": "female",
+      "categoryCode": "gender"
+    },
+    {
+      "categoryName": "Gender",
+      "displayName": "Other",
+      "filterCode": "other",
+      "categoryCode": "gender"
+    },
+    {
+      "categoryName": "Employment Type",
+      "displayName": "Permanent",
+      "filterCode": "permanent",
+      "categoryCode": "employment_type"
+    },
+    {
+      "categoryName": "Employment Type",
+      "displayName": "Part-time",
+      "filterCode": "part_time",
+      "categoryCode": "employment_type"
+    },
+    {
+      "categoryName": "Employment Type",
+      "displayName": "Contract",
+      "filterCode": "contract",
+      "categoryCode": "employment_type"
+    },
+    {
+      "categoryName": "Employment Type",
+      "displayName": "Intern",
+      "filterCode": "intern",
+      "categoryCode": "employment_type"
+    },
+    {
+      "categoryName": "Employment Type",
+      "displayName": "Trainee",
+      "filterCode": "trainee",
+      "categoryCode": "employment_type"
+    },
+    {
+      "categoryName": "Employment Type",
+      "displayName": "Freelance",
+      "filterCode": "freelance",
+      "categoryCode": "employment_type"
+    },
+    {
+      "categoryName": "Employment Discipline",
+      "displayName": "Diploma",
+      "filterCode": "diploma",
+      "categoryCode": "employment_discipline"
+    },
+    {
+      "categoryName": "Employment Discipline",
+      "displayName": "BTech",
+      "filterCode": "btech",
+      "categoryCode": "employment_discipline"
+    },
+    {
+      "categoryName": "Employment Discipline",
+      "displayName": "BE",
+      "filterCode": "be",
+      "categoryCode": "employment_discipline"
+    },
+    {
+      "categoryName": "Employment Discipline",
+      "displayName": "BSc",
+      "filterCode": "bsc",
+      "categoryCode": "employment_discipline"
+    },
+    {
+      "categoryName": "Employment Discipline",
+      "displayName": "BCA",
+      "filterCode": "bca",
+      "categoryCode": "employment_discipline"
+    },
+    {
+      "categoryName": "Employment Discipline",
+      "displayName": "BA",
+      "filterCode": "ba",
+      "categoryCode": "employment_discipline"
+    },
+    {
+      "categoryName": "Employment Discipline",
+      "displayName": "BCom",
+      "filterCode": "bcom",
+      "categoryCode": "employment_discipline"
+    },
+    {
+      "categoryName": "Employment Discipline",
+      "displayName": "MTech",
+      "filterCode": "mtech",
+      "categoryCode": "employment_discipline"
+    },
+    {
+      "categoryName": "Employment Discipline",
+      "displayName": "ME",
+      "filterCode": "me",
+      "categoryCode": "employment_discipline"
+    },
+    {
+      "categoryName": "Employment Discipline",
+      "displayName": "MCA",
+      "filterCode": "mca",
+      "categoryCode": "employment_discipline"
+    },
+    {
+      "categoryName": "Employment Discipline",
+      "displayName": "MSc",
+      "filterCode": "msc",
+      "categoryCode": "employment_discipline"
+    },
+    {
+      "categoryName": "Employment Discipline",
+      "displayName": "MA",
+      "filterCode": "ma",
+      "categoryCode": "employment_discipline"
+    },
+    {
+      "categoryName": "Employment Discipline",
+      "displayName": "MCom",
+      "filterCode": "mcom",
+      "categoryCode": "employment_discipline"
+    },
+    {
+      "categoryName": "Employment Discipline",
+      "displayName": "PhD",
+      "filterCode": "phd",
+      "categoryCode": "employment_discipline"
+    },
+    {
+      "categoryName": "Employment Discipline",
+      "displayName": "ITI",
+      "filterCode": "iti",
+      "categoryCode": "employment_discipline"
+    },
+    {
+      "categoryName": "Employment Discipline",
+      "displayName": "High School (10th)",
+      "filterCode": "high_school_10",
+      "categoryCode": "employment_discipline"
+    },
+    {
+      "categoryName": "Employment Discipline",
+      "displayName": "Higher Secondary (12th)",
+      "filterCode": "higher_secondary_12",
+      "categoryCode": "employment_discipline"
+    },
+    {
+      "categoryName": "Regularization Status",
+      "displayName": "Pending with L1",
+      "filterCode": "pending_l1",
+      "categoryCode": "regularization_status"
+    },
+    {
+      "categoryName": "Regularization Status",
+      "displayName": "Pending with L2",
+      "filterCode": "pending_l2",
+      "categoryCode": "regularization_status"
+    },
+    {
+      "categoryName": "Regularization Status",
+      "displayName": "Pending with Admin",
+      "filterCode": "pending_admin",
+      "categoryCode": "regularization_status"
+    },
+    {
+      "categoryName": "Regularization Status",
+      "displayName": "Approved",
+      "filterCode": "approved",
+      "categoryCode": "regularization_status"
+    },
+    {
+      "categoryName": "Regularization Status",
+      "displayName": "Approved by Admin",
+      "filterCode": "approved_admin",
+      "categoryCode": "regularization_status"
+    },
+    {
+      "categoryName": "Regularization Status",
+      "displayName": "Rejected by L1",
+      "filterCode": "rejected_l1",
+      "categoryCode": "regularization_status"
+    },
+    {
+      "categoryName": "Regularization Status",
+      "displayName": "Rejected by L2",
+      "filterCode": "rejected_l2",
+      "categoryCode": "regularization_status"
+    },
+    {
+      "categoryName": "Regularization Status",
+      "displayName": "Rejected",
+      "filterCode": "rejected_admin",
+      "categoryCode": "regularization_status"
+    },
+    {
+      "categoryName": "Regularization Status",
+      "displayName": "Cancelled",
+      "filterCode": "cancelled",
+      "categoryCode": "regularization_status"
+    },
+    {
+      "categoryName": "Designation",
+      "displayName": "Software Engineer",
+      "filterCode": "software_engineer",
+      "categoryCode": "designation"
+    },
+    {
+      "categoryName": "Designation",
+      "displayName": "Senior Software Engineer",
+      "filterCode": "senior_software_engineer",
+      "categoryCode": "designation"
+    },
+    {
+      "categoryName": "Designation",
+      "displayName": "Junior Software Engineer",
+      "filterCode": "junior_software_engineer",
+      "categoryCode": "designation"
+    },
+    {
+      "categoryName": "Designation",
+      "displayName": "Team Lead",
+      "filterCode": "team_lead",
+      "categoryCode": "designation"
+    },
+    {
+      "categoryName": "Designation",
+      "displayName": "Manager",
+      "filterCode": "manager",
+      "categoryCode": "designation"
+    },
+    {
+      "categoryName": "Designation",
+      "displayName": "HR Executive",
+      "filterCode": "hr_executive",
+      "categoryCode": "designation"
+    },
+    {
+      "categoryName": "Designation",
+      "displayName": "HR Manager",
+      "filterCode": "hr_manager",
+      "categoryCode": "designation"
+    },
+    {
+      "categoryName": "Work Mode",
+      "displayName": "Work From Office",
+      "filterCode": "wfo",
+      "categoryCode": "work_mode"
+    },
+    {
+      "categoryName": "Work Mode",
+      "displayName": "Work From Home",
+      "filterCode": "wfh",
+      "categoryCode": "work_mode"
+    },
+    {
+      "categoryName": "Work Mode",
+      "displayName": "Hybrid",
+      "filterCode": "hybrid",
+      "categoryCode": "work_mode"
+    },
+    {
+      "categoryName": "Survey Status",
+      "displayName": "In-progress",
+      "filterCode": "in_progress",
+      "categoryCode": "survey_status"
+    },
+    {
+      "categoryName": "Survey Status",
+      "displayName": "Completed",
+      "filterCode": "completed",
+      "categoryCode": "survey_status"
+    },
+    {
+      "categoryName": "Timesheet Status",
+      "displayName": "Draft",
+      "filterCode": "draft",
+      "categoryCode": "timesheet_status"
+    },
+    {
+      "categoryName": "Timesheet Status",
+      "displayName": "Submitted",
+      "filterCode": "submitted",
+      "categoryCode": "timesheet_status"
+    },
+    {
+      "categoryName": "Timesheet Status",
+      "displayName": "Approved",
+      "filterCode": "approved",
+      "categoryCode": "timesheet_status"
+    },
+    {
+      "categoryName": "Timesheet Status",
+      "displayName": "Rejected",
+      "filterCode": "rejected",
+      "categoryCode": "timesheet_status"
+    },
+    {
+      "categoryName": "Attendance Regularization Reason",
+      "displayName": "Forgot Check-in",
+      "filterCode": "forgot_checkin",
+      "categoryCode": "attendance_regularization_reason"
+    },
+    {
+      "categoryName": "Attendance Regularization Reason",
+      "displayName": "Late Check-out",
+      "filterCode": "late_checkout",
+      "categoryCode": "attendance_regularization_reason"
+    },
+    
+    {
+      "categoryName": "Attendance Regularization Reason",
+      "displayName": "Forgot Check-out",
+      "filterCode": "forgot_checkout",
+      "categoryCode": "attendance_regularization_reason"
+    },
+    
+    {
+      "categoryName": "Attendance Regularization Reason",
+      "displayName": "Early Check-out",
+      "filterCode": "early_checkout",
+      "categoryCode": "attendance_regularization_reason"
+    },
+    
+    {
+      "categoryName": "Attendance Regularization Reason",
+      "displayName": "Missed Break",
+      "filterCode": "missed_break",
+      "categoryCode": "attendance_regularization_reason"
+    }, 
+    {
+      "categoryName": "Attendance Regularization Reason",
+      "displayName": "System Error",
+      "filterCode": "system_error",
+      "categoryCode": "attendance_regularization_reason"
+    },
+    {
+      "categoryName": "Attendance Regularization Reason",
+      "displayName": "Other",
+      "filterCode": "other",
+      "categoryCode": "attendance_regularization_reason"
+    },
+      {
+  "categoryName": "Project Domain",
+  "displayName": "Web",
+  "filterCode": "web",
+  "categoryCode": "project_domain"
+},
+{
+   "categoryName": "Project Domain",
+  "displayName": "Backend",
+  "filterCode": "backend",
+   "categoryCode": "project_domain"
+},
+{
+   "categoryName": "Project Domain",
+  "displayName": "Mobile",
+  "filterCode": "mobile",
+   "categoryCode": "project_domain"
+},
+{
+   "categoryName": "Project Domain",
+  "displayName": "AI",
+  "filterCode": "ai",
+   "categoryCode": "project_domain"
+},
+{
+   "categoryName": "Project Domain",
+  "displayName": "Python",
+  "filterCode": "python",
+   "categoryCode": "project_domain"
+},
+{
+   "categoryName": "Project Domain",
+  "displayName": "Cybersecurity",
+  "filterCode": "cybersecurity",
+   "categoryCode": "project_domain"
+}
+
+,
+{
+  "categoryName": "Project Status",
+  "displayName": "Active",
+  "filterCode": "active",
+  "categoryCode": "project_status"
+},
+{
+  "categoryName": "Project Status",
+  "displayName": "Inactive",
+  "filterCode": "in-active",
+  "categoryCode": "project_status"
+}
+  ,  
+{
+  "categoryName": "Project Category",
+  "displayName": "Internal",
+  "filterCode": "internal",
+  "categoryCode": "project_category"
+},
+{
+  "categoryName": "Project Category",
+  "displayName": "External",
+  "filterCode": "external",
+  "categoryCode": "project_category"
+}
+
+,
+
+{
+  "categoryName": "Allocation Grade",
+  "displayName": "A+",
+  "filterCode": "a_plus",
+  "categoryCode": "allocation_grade"
+},
+{
+  "categoryName": "Allocation Grade",
+  "displayName": "A",
+  "filterCode": "a",
+  "categoryCode": "allocation_grade"
+},
+{
+  "categoryName": "Allocation Grade",
+  "displayName": "B",
+  "filterCode": "b",
+  "categoryCode": "allocation_grade"
+},
+{
+  "categoryName": "Allocation Grade",
+  "displayName": "B+",
+  "filterCode": "b_plus",
+  "categoryCode": "allocation_grade"
+}
+
+,
+{
+  "categoryName": "Project Priority",
+  "displayName": "High",
+  "filterCode": "high",
+  "categoryCode": "project_priority"
+},
+{
+  "categoryName": "Project Priority",
+  "displayName": "Medium",
+  "filterCode": "medium",
+  "categoryCode": "project_priority"
+},
+{
+  "categoryName": "Project Priority",
+  "displayName": "Low",
+  "filterCode": "low",
+  "categoryCode": "project_priority"
+}
+
+,
+{
+  "categoryName": "Project Role",
+  "displayName": "Developer",
+  "filterCode": "developer",
+  "categoryCode": "project_role"
+},
+{
+  "categoryName": "Project Role",
+  "displayName": "Tester",
+  "filterCode": "tester",
+  "categoryCode": "project_role"
+},
+{
+  "categoryName": "Project Role",
+  "displayName": "Designer",
+  "filterCode": "designer",
+  "categoryCode": "project_role"
+},
+{
+  "categoryName": "Project Role",
+  "displayName": "Manager",
+  "filterCode": "manager",
+  "categoryCode": "project_role"
+},
+{
+  "categoryName": "Emergency Contact Relationship",
+  "displayName": "Parent",
+  "filterCode": "parent",
+  "categoryCode": "relationship"
+},
+{
+  "categoryName": "Emergency Contact Relationship",
+  "displayName": "Father",
+  "filterCode": "father",
+  "categoryCode": "relationship"
+},
+{
+  "categoryName": "Emergency Contact Relationship",
+  "displayName": "Mother",
+  "filterCode": "mother",
+  "categoryCode": "relationship"
+},
+{
+  "categoryName": "Emergency Contact Relationship",
+  "displayName": "Spouse",
+  "filterCode": "spouse",
+  "categoryCode": "relationship"
+},
+{
+  "categoryName": "Emergency Contact Relationship",
+  "displayName": "Sibling",
+  "filterCode": "sibling",
+  "categoryCode": "relationship"
+},
+{
+  "categoryName": "Emergency Contact Relationship",
+  "displayName": "Brother",
+  "filterCode": "brother",
+  "categoryCode": "relationship"
+},
+{
+  "categoryName": "Emergency Contact Relationship",
+  "displayName": "Sister",
+  "filterCode": "sister",
+  "categoryCode": "relationship"
+},
+{
+  "categoryName": "Emergency Contact Relationship",
+  "displayName": "Child",
+  "filterCode": "child",
+  "categoryCode": "relationship"
+},
+{
+  "categoryName": "Emergency Contact Relationship",
+  "displayName": "Relative",
+  "filterCode": "relative",
+  "categoryCode": "relationship"
+},
+{
+  "categoryName": "Emergency Contact Relationship",
+  "displayName": "Friend",
+  "filterCode": "friend",
+  "categoryCode": "relationship"
+},
+{
+  "categoryName": "Emergency Contact Relationship",
+  "displayName": "Guardian",
+  "filterCode": "guardian",
+  "categoryCode": "relationship"
+},
+{
+  "categoryName": "Emergency Contact Relationship",
+  "displayName": "Other",
+  "filterCode": "other",
+  "categoryCode": "relationship"
+},
+
+{
+  "categoryName":"organization_status",
+  "displayName":"Active",
+  "filterCode":"active",
+  "categoryCode":"organization_status"
+}
+
+,
+{
+  "categoryName":"organization_status",
+  "displayName":"Inactive",
+  "filterCode":"inactive",
+  "categoryCode":"organization_status"
+}
+,
+{
+  "categoryName":"organization_status",
+  "displayName":"Suspended",
+  "filterCode":"suspended",
+  "categoryCode":"organization_status"
+}
+,
+{
+  "categoryName":"Game Type",
+  "displayName":"Foosball",
+  "filterCode":"foosball",
+  "categoryCode":"game_type"
+},
+{
+  "categoryName":"Game Type",
+  "displayName":"Table Tennis",
+  "filterCode":"table_tennis",
+  "categoryCode":"game_type"
+},
+{
+  "categoryName":"Game Type",
+  "displayName":"Billiards",
+  "filterCode":"billiards",
+  "categoryCode":"game_type"
+},
+{
+  "categoryName":"Game Type",
+  "displayName":"Carrom",
+  "filterCode":"carrom",
+  "categoryCode":"game_type"
+},
+{
+  "categoryName":"Game Type",
+  "displayName":"Chess",
+  "filterCode":"chess",
+  "categoryCode":"game_type"
+},
+{
+  "categoryName":"Game Type",
+  "displayName":"Air Hockey",
+  "filterCode":"air_hockey",
+  "categoryCode":"game_type"
+},
+{
+  "categoryName": "Group Status",
+  "displayName": "Active",  
+  "filterCode": "active",
+  "categoryCode": "group_status"
+},
+{
+  "categoryName": "Group Status",
+  "displayName": "Inactive",
+  "filterCode": "inactive",
+  "categoryCode": "group_status"
+}
+]

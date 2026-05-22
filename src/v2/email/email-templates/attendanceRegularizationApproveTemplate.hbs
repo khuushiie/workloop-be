@@ -1,0 +1,76 @@
+<html>
+  <head>
+    <style>
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+          Arial, sans-serif;
+        color: #333;
+      }
+      .container {
+        max-width: 900px;
+        background-color: white;
+        text-align: left;
+      }
+      .footer {
+        margin-top: 20px;
+        font-size: 12px;
+        color: #888;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <table
+        width="100%"
+        border="0"
+        cellspacing="0"
+        cellpadding="0"
+        style="border-bottom:2px solid #e0e0e0;"
+      >
+        <tr>
+          <td align="left" style="padding:0; margin:0;">
+            <h1 style="font-size:24px; color:green; margin:0;">Attendance
+              Regularization Approved!!</h1>
+          </td>
+          <td align="right" style="padding:0; margin:0;">
+            <img
+              src="https://storage.googleapis.com/tsm-hrms/logo/tsm-logo.png"
+              width="70"
+              height="50"
+              alt="Logo"
+            />
+          </td>
+        </tr>
+      </table>
+
+      {{#if isApplicant}}
+        <p>Dear,
+          <span style="text-transform: capitalize;">{{userName}}</span></p>
+        <p>Your attendance regularization request has been
+          <span style="color:green;"><strong>approved</strong></span>. Please
+          ensure that you Don't forget to follow the proper guidelines.</p>
+
+        <p>Don't worry we have got your back for this one!!</p>
+      {{/if}}
+
+      {{#if isHR}}
+        <p>Dear, HR</p>
+        <p><span style="text-transform: capitalize;">{{userName}}</span>
+          regularization request has been
+          <span style="color:green;"><strong>approved</strong></span>.</p>
+
+        <p>Please make sure everything is correct!!</p>
+      {{/if}}
+
+      <p>Warm Regards,
+        <br />
+        Team TSM</p>
+
+      <div class="footer">
+        This is an automated notification. Please do not reply to this email.
+      </div>
+    </div>
+  </body>
+</html>

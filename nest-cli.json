@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/nest-cli",
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "src",
+  "compilerOptions": {
+    "assets": [
+      "email/email-templates/**/*",
+      "v2/email/email-templates/**/*"
+    ],
+    "deleteOutDir": true,
+    "plugins": ["@nestjs/swagger"],
+    "watchAssets": true,
+    "webpack": false,
+    "tsConfigPath": "tsconfig.build.json"
+  }
+}
